@@ -1,0 +1,90 @@
+{
+  "station": "Aotizhongxin",
+  "horizon_hours": 1,
+  "winner": "Random Forest",
+  "features": [
+    "PM2.5",
+    "TEMP",
+    "PRES",
+    "DEWP",
+    "RAIN",
+    "WSPM",
+    "pm25_lag_1h",
+    "pm25_lag_2h",
+    "pm25_lag_3h",
+    "pm25_lag_6h",
+    "pm25_lag_24h",
+    "pm25_roll_mean_3h",
+    "pm25_roll_mean_6h",
+    "pm25_roll_mean_24h",
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos"
+  ],
+  "validation_metrics": {
+    "Persistence": {
+      "MAE": 10.11124213836478,
+      "MSE": 422.87971698113205,
+      "RMSE": 20.56403941304169,
+      "R2": 0.9398716972525757
+    },
+    "Linear Regression": {
+      "MAE": 9.899070088270866,
+      "MSE": 371.13634478858796,
+      "RMSE": 19.264899293497177,
+      "R2": 0.947228969364316
+    },
+    "Random Forest": {
+      "MAE": 9.878024140085651,
+      "MSE": 382.6422421580769,
+      "RMSE": 19.561243369430198,
+      "R2": 0.9455929720520015
+    },
+    "Gradient Boosting": {
+      "MAE": 9.957586665468213,
+      "MSE": 384.9111580116537,
+      "RMSE": 19.6191528362377,
+      "R2": 0.9452703600801478
+    }
+  },
+  "test_metrics": {
+    "Persistence": {
+      "MAE": 11.019449901768173,
+      "MSE": 438.9408644400786,
+      "RMSE": 20.950915599087278,
+      "R2": 0.9502724757796923
+    },
+    "Linear Regression": {
+      "MAE": 10.758605471593487,
+      "MSE": 385.6313319746533,
+      "RMSE": 19.637498108838948,
+      "R2": 0.9563119022300623
+    },
+    "Random Forest": {
+      "MAE": 10.755978164328612,
+      "MSE": 397.2210697761758,
+      "RMSE": 19.930405660100746,
+      "R2": 0.9549989031135016
+    },
+    "Gradient Boosting": {
+      "MAE": 10.827448361755241,
+      "MSE": 405.56691818567253,
+      "RMSE": 20.1386920674028,
+      "R2": 0.9540534035882942
+    }
+  },
+  "random_forest_best_params": {
+    "model__n_estimators": 120,
+    "model__min_samples_leaf": 4,
+    "model__max_features": 1.0,
+    "model__max_depth": 12
+  },
+  "gradient_boosting_best_params": {
+    "model__subsample": 1.0,
+    "model__n_estimators": 160,
+    "model__min_samples_leaf": 5,
+    "model__max_depth": 4,
+    "model__learning_rate": 0.03
+  }
+}
